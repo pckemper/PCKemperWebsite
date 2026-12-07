@@ -222,7 +222,7 @@
     "isDynamicEntry": true
   },
   "index.html": {
-    "file": "assets/index-CpQhZ7Oq.js",
+    "file": "assets/index-DCQ1Wa8x.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -292,7 +292,7 @@
     ]
   },
   "src/bauteile/Muster.tsx": {
-    "file": "assets/Muster-DVBG7HZf.js",
+    "file": "assets/Muster-D00XsEni.js",
     "name": "Muster",
     "src": "src/bauteile/Muster.tsx",
     "isDynamicEntry": true,
@@ -301,7 +301,7 @@
     ]
   },
   "src/lader/inhaltOnline.ts": {
-    "file": "assets/inhaltOnline-CTldYxPJ.js",
+    "file": "assets/inhaltOnline-C1WBaG2B.js",
     "name": "inhaltOnline",
     "src": "src/lader/inhaltOnline.ts",
     "isDynamicEntry": true,
